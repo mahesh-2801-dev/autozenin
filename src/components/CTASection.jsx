@@ -12,16 +12,16 @@ const CTASection = () => {
 
                     <div className="relative z-10 max-w-3xl mx-auto">
                         <h2 className="text-4xl lg:text-5xl font-extrabold text-white mb-8 leading-tight">
-                            You're at the end — <br />
-                            <span className="text-blue-400">now let's build something that actually works.</span>
+                            Ready to stop doing everything <br />
+                            <span className="text-blue-400">manually?</span>
                         </h2>
                         <p className="text-slate-400 text-lg mb-10 max-w-xl mx-auto">
-                            Stop waiting for the perfect moment. Let's start automating your growth today with smart tech and better design.
+                            Book a free 15-minute call with our team and let's automate your growth today.
                         </p>
-                        <button className="bg-white text-slate-900 px-10 py-5 rounded-2xl font-bold text-xl hover:bg-blue-50 transition-all flex items-center justify-center space-x-3 mx-auto shadow-xl">
-                            <span>Start a Project</span>
+                        <a href="#contact" className="inline-flex bg-white text-slate-900 px-10 py-5 rounded-2xl font-bold text-xl hover:bg-blue-50 transition-all items-center justify-center space-x-3 mx-auto shadow-xl">
+                            <span>Book a Call</span>
                             <ArrowRight size={22} />
-                        </button>
+                        </a>
                     </div>
                 </div>
             </div>

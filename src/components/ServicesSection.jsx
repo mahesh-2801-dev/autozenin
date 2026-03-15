@@ -6,20 +6,20 @@ const ServicesSection = () => {
     const services = [
         {
             icon: Cpu,
-            title: 'Automation & AI',
-            description: 'WhatsApp automation, AI chatbots, and workflow automation to streamline your operations.',
+            title: 'Automation & AI Agents',
+            description: 'WhatsApp and workflow automations to respond to leads instantly. (Starts from ₹10,000)',
             path: '/services/automation-ai'
         },
         {
             icon: Globe,
             title: 'Web Development',
-            description: 'High-performance landing pages, React web apps, and e-commerce websites built for growth.',
+            description: 'Modern, mobile-first, SEO-optimized sites. (Starts from ₹8,000)',
             path: '/services/web-development'
         },
         {
             icon: Rocket,
-            title: 'Marketing',
-            description: 'Google Ads, SEO optimization, and social media marketing to scale your reach and ROI.',
+            title: 'Digital Marketing',
+            description: 'Ads and SEO for consistent monthly growth. (Starts from ₹8,000/mo)',
             path: '/services/marketing'
         }
     ];

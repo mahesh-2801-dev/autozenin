@@ -5,20 +5,20 @@ const HowItWorks = () => {
     const steps = [
         {
             icon: MessageSquare,
-            title: 'Share Your Vision',
-            description: 'We start with a deep dive into your goals, challenges, and target audience.',
+            title: 'Discovery Call',
+            description: 'A quick 15-minute call to define your requirements.',
             stepNum: '01'
         },
         {
             icon: Target,
-            title: 'Plan the Strategy',
-            description: 'Our team crafts a custom roadmap including design, tech stack, and marketing approach.',
+            title: 'Proposal',
+            description: 'A detailed plan with a fixed price and timeline.',
             stepNum: '02'
         },
         {
             icon: Zap,
-            title: 'Launch and Grow',
-            description: 'We execute the plan, polish the details, and help you scale your results.',
+            title: 'Build and Deliver',
+            description: 'We execute the plan and deploy your automated system.',
             stepNum: '03'
         }
     ];

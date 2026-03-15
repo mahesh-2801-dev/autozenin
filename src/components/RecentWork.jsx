@@ -4,16 +4,22 @@ import { ExternalLink } from 'lucide-react';
 const RecentWork = () => {
     const projects = [
         {
-            title: 'E-commerce Automation System',
-            description: 'Complete backend automation for a multi-vendor platform, reducing manual labor by 70%.',
-            image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800',
-            tags: ['Automation', 'Backend']
+            title: 'WhatsApp Lead Follow-Up Automation',
+            description: 'Instant lead engagement and automated follow-ups via WhatsApp.',
+            image: 'https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&q=80&w=800',
+            tags: ['WhatsApp', 'Automation']
         },
         {
-            title: 'AI Customer Support Agent',
-            description: 'Intelligent chatbot handling 80% of routine inquiries for a major retail brand.',
-            image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800',
-            tags: ['AI', 'Customer Support']
+            title: 'Automated Lead Collection CRM',
+            description: 'Centralized lead management system with automatic data entry and tracking.',
+            image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800',
+            tags: ['CRM', 'Data']
+        },
+        {
+            title: 'Business Analytics Dashboards',
+            description: 'Real-time performance tracking and actionable business insights.',
+            image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800',
+            tags: ['Analytics', 'Dashboard']
         }
     ];
 
@@ -24,7 +30,7 @@ const RecentWork = () => {
                     <div className="max-w-2xl">
                         <h2 className="text-4xl font-bold text-slate-900 mb-4">Recent Work</h2>
                         <p className="text-lg text-slate-600">
-                            Explore how we've helped businesses leverage technology to grow and automate.
+                            We use real systems (no mockups), understand Indian payment/WhatsApp ecosystems, and provide direct access to the builders.
                         </p>
                     </div>
                     <button className="inline-flex items-center space-x-2 text-blue-600 font-bold hover:underline">

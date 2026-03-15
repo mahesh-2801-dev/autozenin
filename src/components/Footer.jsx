@@ -49,7 +49,7 @@ const Footer = () => {
                 </div>
 
                 <div className="pt-8 border-t border-slate-800 text-center text-slate-500 text-sm">
-                    <p>© {currentYear} Autozenin. All rights reserved.</p>
+                    <p>© 2026 Autozenin. All rights reserved.</p>
                 </div>
             </div>
         </footer>

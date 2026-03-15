@@ -15,15 +15,23 @@ const Hero = () => {
                         <span>Digital Solutions for the Future</span>
                     </div>
 
-                    <h1 className="text-5xl lg:text-7xl font-extrabold text-slate-900 leading-tight tracking-tight mb-8">
-                        <span className="block">Automate Your Business</span>
-                        <span className="block text-blue-600">Build Better Websites</span>
-                        <span className="block">Get More Customers</span>
+                    <h1 className="text-5xl lg:text-7xl font-extrabold text-slate-900 leading-tight tracking-tight mb-6">
+                        <span className="block">Are you running your business</span>
+                        <span className="block text-blue-600">or is your business running you?</span>
                     </h1>
 
-                    <p className="text-lg lg:text-xl text-slate-600 mb-10 leading-relaxed max-w-2xl mx-auto">
-                        Helping modern businesses scale with smart automation and high-performance websites. We bridge the gap between technology and growth.
+                    <p className="text-lg lg:text-xl text-slate-600 mb-8 leading-relaxed max-w-2xl mx-auto">
+                        We build websites, automations, and AI systems that bring you customers and remove manual work — so you can focus on growing your business.
                     </p>
+
+                    <div className="bg-white/60 backdrop-blur-sm border border-slate-200 rounded-2xl p-6 mb-10 text-left max-w-3xl mx-auto shadow-sm">
+                        <h3 className="text-slate-800 font-bold mb-3 flex items-center"><Sparkles size={18} className="text-blue-500 mr-2" /> Stop losing money on:</h3>
+                        <ul className="text-slate-600 space-y-2">
+                            <li className="flex items-start"><span className="text-red-500 mr-2 font-bold">—</span> Losing leads on WhatsApp/Instagram due to slow response times</li>
+                            <li className="flex items-start"><span className="text-red-500 mr-2 font-bold">—</span> Time wasted on repetitive manual data entry</li>
+                            <li className="flex items-start"><span className="text-red-500 mr-2 font-bold">—</span> Underperforming, legacy websites that don't convert</li>
+                        </ul>
+                    </div>
 
                     <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                         <a href="#contact" className="w-full sm:w-auto bg-blue-600 text-white px-8 py-4 rounded-2xl font-bold text-lg hover:bg-blue-700 transition-all shadow-xl hover:shadow-blue-200 flex items-center justify-center space-x-2">
