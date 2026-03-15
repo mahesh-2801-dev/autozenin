@@ -7,19 +7,19 @@ const ServicesSection = () => {
         {
             icon: Cpu,
             title: 'Automation & AI Agents',
-            description: 'WhatsApp and workflow automations to respond to leads instantly. (Starts from ₹10,000)',
+            description: 'WhatsApp and workflow automations to respond to leads instantly.',
             path: '/services/automation-ai'
         },
         {
             icon: Globe,
             title: 'Web Development',
-            description: 'Modern, mobile-first, SEO-optimized sites. (Starts from ₹8,000)',
+            description: 'Modern, mobile-first, SEO-optimized sites.',
             path: '/services/web-development'
         },
         {
             icon: Rocket,
             title: 'Digital Marketing',
-            description: 'Ads and SEO for consistent monthly growth. (Starts from ₹8,000/mo)',
+            description: 'Ads and SEO for consistent monthly growth.',
             path: '/services/marketing'
         }
     ];

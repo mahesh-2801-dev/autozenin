@@ -28,7 +28,8 @@ const Navbar = () => {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="flex justify-between items-center">
                     <div className="flex-shrink-0">
-                        <Link to="/" className="text-2xl font-bold text-blue-600 tracking-tight">
+                        <Link to="/" className="text-2xl font-bold text-blue-600 tracking-tight flex items-center gap-2">
+                            <img src="/logo.jpeg" alt="Autozenin Logo" className="w-10 h-10 object-cover rounded-full shadow-sm" />
                             Autozenin
                         </Link>
                     </div>

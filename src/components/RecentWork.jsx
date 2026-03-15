@@ -6,7 +6,7 @@ const RecentWork = () => {
         {
             title: 'WhatsApp Lead Follow-Up Automation',
             description: 'Instant lead engagement and automated follow-ups via WhatsApp.',
-            image: 'https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&q=80&w=800',
+            image: '/OIP.jpg',
             tags: ['WhatsApp', 'Automation']
         },
         {
