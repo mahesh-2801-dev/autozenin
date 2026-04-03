@@ -23,7 +23,7 @@ const About = () => {
                             About <span className="gradient-text">Autozenin</span>
                         </h1>
                         <p className="text-xl text-slate-500 max-w-2xl mx-auto leading-relaxed">
-                            A small team from Vijayawada building professional technology for businesses worldwide.
+                            Building professional technology for businesses worldwide from Vijayawada.
                         </p>
                     </motion.div>
                 </div>
