@@ -63,45 +63,42 @@ const Services = () => {
                         {services.map((service, index) => (
                             <motion.div 
                                 key={index}
-                                initial={{ opacity: 0, x: index % 2 === 0 ? -50 : 50 }}
-                                whileInView={{ opacity: 1, x: 0 }}
+                                initial={{ opacity: 0, y: 30 }}
+                                whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: true }}
                                 transition={{ duration: 0.8 }}
-                                className={`grid grid-cols-1 lg:grid-cols-2 gap-16 items-center`}
+                                className="bg-slate-50 border border-slate-100 rounded-[3rem] p-12 lg:p-20 relative overflow-hidden"
                             >
-                                <div className={index % 2 !== 0 ? 'lg:order-2' : ''}>
-                                    <div className={`w-16 h-16 ${service.lightColor} ${service.textColor} rounded-2xl flex items-center justify-center mb-8 shadow-sm`}>
-                                        <service.icon size={32} />
+                                {/* Background accent */}
+                                <div className={`absolute top-0 right-0 w-64 h-64 ${service.lightColor} opacity-50 rounded-bl-[200px] -mr-20 -mt-20`}></div>
+                                
+                                <div className="max-w-3xl mx-auto flex flex-col md:flex-row gap-12 md:gap-20 items-center md:items-start text-center md:text-left relative z-10">
+                                    <div className={`w-24 h-24 ${service.lightColor} ${service.textColor} rounded-3xl flex items-center justify-center shrink-0 shadow-lg shadow-black/5`}>
+                                        <service.icon size={48} />
                                     </div>
-                                    <h2 className="text-4xl font-bold text-slate-900 mb-6">{service.title}</h2>
-                                    <p className="text-xl text-slate-600 mb-8 leading-relaxed">
-                                        {service.description}
-                                    </p>
-                                    <ul className="space-y-4 mb-10">
-                                        {service.features.map((feature, fIdx) => (
-                                            <li key={fIdx} className="flex items-center text-slate-700 font-medium">
-                                                <CheckCircle2 size={20} className="text-emerald-500 mr-3 shrink-0" />
-                                                <span>{feature}</span>
-                                            </li>
-                                        ))}
-                                    </ul>
-                                    <Link 
-                                        to={service.path}
-                                        className={`inline-flex items-center ${service.color} text-white px-8 py-3.5 rounded-full font-bold shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all`}
-                                    >
-                                        Learn More
-                                        <ArrowRight size={20} className="ml-2" />
-                                    </Link>
-                                </div>
-                                <div className={`relative ${index % 2 !== 0 ? 'lg:order-1' : ''}`}>
-                                    <div className={`absolute inset-0 ${service.color} opacity-5 rounded-[2.5rem] blur-2xl transform translate-y-8`}></div>
-                                    <div className="bg-slate-50 border border-slate-100 rounded-[2.5rem] p-4 p-8 relative z-10 shadow-xl card-hover group h-[450px] flex items-center justify-center">
-                                         <service.icon size={180} className={`${service.textColor} opacity-20 group-hover:scale-110 group-hover:rotate-6 transition-transform duration-700`} />
-                                         <div className="absolute inset-0 flex items-center justify-center p-12">
-                                             <div className="text-center opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                                                 <p className="text-lg font-bold text-slate-800">Transform your business with {service.title}</p>
-                                             </div>
-                                         </div>
+                                    
+                                    <div className="flex-grow">
+                                        <h2 className="text-4xl font-black text-slate-900 mb-6 tracking-tight">{service.title}</h2>
+                                        <p className="text-xl text-slate-600 mb-10 leading-relaxed font-medium">
+                                            {service.description}
+                                        </p>
+                                        
+                                        <ul className="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-8 mb-12">
+                                            {service.features.map((feature, fIdx) => (
+                                                <li key={fIdx} className="flex items-center text-slate-700 font-bold text-sm">
+                                                    <CheckCircle2 size={18} className="text-emerald-500 mr-3 shrink-0" />
+                                                    <span>{feature}</span>
+                                                </li>
+                                            ))}
+                                        </ul>
+                                        
+                                        <Link 
+                                            to={service.path}
+                                            className={`inline-flex items-center ${service.color} text-white px-10 py-5 rounded-full font-black shadow-2xl shadow-${service.textColor}/20 hover:shadow-xl hover:-translate-y-1 transition-all uppercase tracking-widest text-xs`}
+                                        >
+                                            Learn More
+                                            <ArrowRight size={18} className="ml-3" />
+                                        </Link>
                                     </div>
                                 </div>
                             </motion.div>
