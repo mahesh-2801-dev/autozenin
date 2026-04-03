@@ -5,12 +5,6 @@ import { Cpu, Globe, Rocket } from 'lucide-react';
 const ServicesSection = () => {
     const services = [
         {
-            icon: Cpu,
-            title: 'Automation & AI Agents',
-            description: 'WhatsApp and workflow automations to respond to leads instantly.',
-            path: '/services/automation-ai'
-        },
-        {
             icon: Globe,
             title: 'Web Development',
             description: 'Modern, mobile-first, SEO-optimized sites.',
@@ -34,7 +28,7 @@ const ServicesSection = () => {
                     </p>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
                     {services.map((service, index) => (
                         <ServiceCard key={index} {...service} />
                     ))}

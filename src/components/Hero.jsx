@@ -1,47 +1,84 @@
 import React from 'react';
-import { ArrowRight, Sparkles } from 'lucide-react';
+import { ArrowRight, Sparkles, Zap, Shield, Globe } from 'lucide-react';
+import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
 
 const Hero = () => {
     return (
-        <section className="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
-            {/* Background blobs */}
-            <div className="absolute top-0 -left-4 w-72 h-72 bg-blue-100 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob"></div>
-            <div className="absolute top-0 -right-4 w-72 h-72 bg-indigo-100 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob animation-delay-2000"></div>
+        <section className="relative pt-32 pb-20 lg:pt-52 lg:pb-32 overflow-hidden bg-white">
+            {/* Background elements */}
+            <div className="absolute top-0 left-1/4 w-[500px] h-[500px] bg-blue-50 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob"></div>
+            <div className="absolute bottom-0 right-1/4 w-[500px] h-[500px] bg-violet-50 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob animation-delay-2000"></div>
+            
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div className="text-center max-w-5xl mx-auto">
+                    <motion.div 
+                        initial={{ opacity: 0, y: 20 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        className="inline-flex items-center space-x-2 px-5 py-2.5 rounded-full bg-slate-900 text-white text-sm font-bold mb-10 shadow-xl shadow-slate-900/10"
+                    >
+                        <Sparkles size={16} className="text-blue-400" />
+                        <span className="uppercase tracking-widest text-[10px]">Digital Excellence for Businesses</span>
+                    </motion.div>
 
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-                <div className="text-center max-w-4xl mx-auto">
-                    <div className="inline-flex items-center space-x-2 px-4 py-2 rounded-full bg-blue-50 text-blue-700 text-sm font-semibold mb-8 border border-blue-100 animate-fade-in">
-                        <Sparkles size={16} />
-                        <span>Digital Solutions for the Future</span>
-                    </div>
+                    <motion.h1 
+                        initial={{ opacity: 0, y: 20 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ delay: 0.1 }}
+                        className="text-5xl md:text-7xl lg:text-8xl font-black text-slate-900 leading-[0.9] tracking-tighter mb-8"
+                    >
+                        Scale your business <br />
+                        <span className="gradient-text">without the stress.</span>
+                    </motion.h1>
 
-                    <h1 className="text-5xl lg:text-7xl font-extrabold text-slate-900 leading-tight tracking-tight mb-6">
-                        <span className="block">Are you running your business</span>
-                        <span className="block text-blue-600">or is your business running you?</span>
-                    </h1>
+                    <motion.p 
+                        initial={{ opacity: 0, y: 20 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ delay: 0.2 }}
+                        className="text-xl md:text-2xl text-slate-500 mb-12 leading-relaxed max-w-3xl mx-auto font-medium"
+                    >
+                        We build high-performance websites and strategic marketing systems that bring you customers while you focus on what you do best.
+                    </motion.p>
 
-                    <p className="text-lg lg:text-xl text-slate-600 mb-8 leading-relaxed max-w-2xl mx-auto">
-                        We build websites, automations, and AI systems that bring you customers and remove manual work — so you can focus on growing your business.
-                    </p>
+                    <motion.div 
+                        initial={{ opacity: 0, y: 20 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ delay: 0.3 }}
+                        className="flex flex-col sm:flex-row items-center justify-center gap-6"
+                    >
+                        <Link to="/contact" className="btn-primary flex items-center space-x-3 text-lg px-10 py-5">
+                            <span>Start Your Project</span>
+                            <ArrowRight size={22} />
+                        </Link>
+                        <Link to="/services" className="btn-outline flex items-center space-x-3 text-lg px-10 py-5">
+                            <span>Our Services</span>
+                        </Link>
+                    </motion.div>
 
-                    <div className="bg-white/60 backdrop-blur-sm border border-slate-200 rounded-2xl p-6 mb-10 text-left max-w-3xl mx-auto shadow-sm">
-                        <h3 className="text-slate-800 font-bold mb-3 flex items-center"><Sparkles size={18} className="text-blue-500 mr-2" /> Stop losing money on:</h3>
-                        <ul className="text-slate-600 space-y-2">
-                            <li className="flex items-start"><span className="text-red-500 mr-2 font-bold">—</span> Losing leads on WhatsApp/Instagram due to slow response times</li>
-                            <li className="flex items-start"><span className="text-red-500 mr-2 font-bold">—</span> Time wasted on repetitive manual data entry</li>
-                            <li className="flex items-start"><span className="text-red-500 mr-2 font-bold">—</span> Underperforming, legacy websites that don't convert</li>
-                        </ul>
-                    </div>
-
-                    <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                        <a href="#contact" className="w-full sm:w-auto bg-blue-600 text-white px-8 py-4 rounded-2xl font-bold text-lg hover:bg-blue-700 transition-all shadow-xl hover:shadow-blue-200 flex items-center justify-center space-x-2">
-                            <span>Book a Call Now</span>
-                            <ArrowRight size={20} />
-                        </a>
-                        <a href="#work" className="w-full sm:w-auto bg-white text-slate-700 px-8 py-4 rounded-2xl font-bold text-lg border border-slate-200 hover:bg-slate-50 transition-all flex items-center justify-center">
-                            View Our Work
-                        </a>
-                    </div>
+                    {/* Trust badges */}
+                    <motion.div 
+                        initial={{ opacity: 0 }}
+                        animate={{ opacity: 1 }}
+                        transition={{ delay: 0.5 }}
+                        className="mt-24 pt-12 border-t border-slate-100 grid grid-cols-2 md:grid-cols-4 gap-8 grayscale opacity-50"
+                    >
+                        <div className="flex items-center justify-center space-x-2 font-bold text-slate-400">
+                            <Zap size={20} />
+                            <span>Fast Delivery</span>
+                        </div>
+                        <div className="flex items-center justify-center space-x-2 font-bold text-slate-400">
+                            <Shield size={20} />
+                            <span>Secure Code</span>
+                        </div>
+                        <div className="flex items-center justify-center space-x-2 font-bold text-slate-400">
+                            <Globe size={20} />
+                            <span>Global Standards</span>
+                        </div>
+                        <div className="flex items-center justify-center space-x-2 font-bold text-slate-400 text-sm">
+                            <span className="text-xl">🏆</span>
+                            <span>Top Rated</span>
+                        </div>
+                    </motion.div>
                 </div>
             </div>
         </section>

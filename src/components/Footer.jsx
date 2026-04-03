@@ -18,13 +18,12 @@ const Footer = () => {
                         </p>
                     </div>
 
-                    {/* Company */}
                     <div className="space-y-4">
-                        <h3 className="text-lg font-semibold">Company</h3>
-                        <ul className="space-y-2">
-                            <li><a href="/#about" className="text-slate-400 hover:text-white transition-colors">About Us</a></li>
-                            <li><a href="/#services" className="text-slate-400 hover:text-white transition-colors">Services</a></li>
-                            <li><a href="/#contact" className="text-slate-400 hover:text-white transition-colors">Contact</a></li>
+                        <h3 className="text-lg font-semibold uppercase tracking-widest text-xs text-slate-500">Company</h3>
+                        <ul className="space-y-3">
+                            <li><Link to="/about" className="text-slate-400 hover:text-white transition-colors font-medium">About Us</Link></li>
+                            <li><Link to="/services" className="text-slate-400 hover:text-white transition-colors font-medium">Services</Link></li>
+                            <li><Link to="/contact" className="text-slate-400 hover:text-white transition-colors font-medium">Contact</Link></li>
                         </ul>
                     </div>
 
